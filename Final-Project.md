@@ -32,7 +32,7 @@ hiểu về bài toán quản lý khách sạn (tùy chọn).
 # 1. Sơ đồ khối yêu cầu
 ## 1.1 UML Class Diagram
 
-![](https://github.com/nguyenLong12345/oop_group10_1_1_24_n02/blob/long/final_Project.png)
+![](https://github.com/nguyenLong12345/oop_group10_1_1_24_n02/blob/finalProject/img/classDiagram.png)
 
 ## 1.2 UML Sequence Diagram
 
