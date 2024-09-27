@@ -41,3 +41,7 @@ hiểu về bài toán quản lý khách sạn (tùy chọn).
 ![](https://github.com/nguyenLong12345/oop_group10_1_1_24_n02/blob/tai/Untitled%20(2).jpg)
 
 ![](https://github.com/nguyenLong12345/oop_group10_1_1_24_n02/blob/tai/Untitled%20(3).jpg)
+
+# Giao diện đầu tiên
+
+![](https://github.com/nguyenLong12345/oop_group10_1_1_24_n02/blob/finalProject/img/first.png)
