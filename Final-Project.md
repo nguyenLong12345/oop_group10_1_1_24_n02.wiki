@@ -54,6 +54,8 @@ hiểu về bài toán quản lý khách sạn (tùy chọn).
 ![](
 ![](
 ![](
+![](
+![](
 ## 1.2 UML Sequence Diagram
 
 
