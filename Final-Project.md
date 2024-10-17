@@ -14,8 +14,8 @@ Nội dung:
 ```
 Bài tập 1. Xây dựng ứng dụng quản lý khách sạn.
 Yêu cầu:
-- Giao diện cửa sổ JavaFX.
-- Có chức năng quản lý phòng.
+- Giao diện cửa sổ JavaSwing GUI.
+- Có chức năng quản lý phòng cơ bản cho người.
 + Thêm, sửa, xóa phòng.
 + Liệt kê phòng còn trống hay không còn trống.
 - Có chức năng đặt phòng, trả phòng.
@@ -28,19 +28,33 @@ như ArrayList, LinkedList, Map, ….
 hiểu về bài toán quản lý khách sạn (tùy chọn).
 
 ```
+Ý tưởng: 
+```
+
+-Ý tưởng của chúng tôi là tạo ra một phần mềm phụ vụ cho việc quản lý khách sạn.
+-Việc thực hiện và thao tác quản lý thông qua user (Manager) khi được khách hàng yêu cầu.
+-Trong phần mềm sẽ có những chức năng cần thiết cho việc quảng lý như:
++ Thêm Phòng, xóa phòng, tìm phòng, chỉnh sửa phòng.
++ Đặt phòng.
++ In hóa đơn.
++ Liệt kê danh sách phòng trống, khách hàng, hóa đơn, đặt phòng.
++ Sửa khách hàng.
+-Bên cạnh đó cũng có thêm phần đăng nhập vào hệ thống để đảm bảo sự bảo mật.
+Ứng dụng sẽ được lưu trữ dữ liệu trên DataBase
+
+
+```
 
 # 1. Sơ đồ khối yêu cầu
-## 1.1 UML Class Diagram
+## 1.1 DataBase Diagram
+![](https://github.com/nguyenLong12345/oop_group10_1_1_24_n02/blob/finalProject/img/%E1%BA%A2nh%20ch%E1%BB%A5p%20m%C3%A0n%20h%C3%ACnh%202024-10-17%20130047.png)
+## 1.2 UML Class Diagram
 
 ![](https://github.com/nguyenLong12345/oop_group10_1_1_24_n02/blob/finalProject/img/class-diagram.png)
 
 ## 1.2 UML Sequence Diagram
 
-![](https://github.com/nguyenLong12345/oop_group10_1_1_24_n02/blob/tai/Untitled%20(1).jpg)
 
-![](https://github.com/nguyenLong12345/oop_group10_1_1_24_n02/blob/tai/Untitled%20(2).jpg)
-
-![](https://github.com/nguyenLong12345/oop_group10_1_1_24_n02/blob/tai/Untitled%20(3).jpg)
 
 # Giao diện đầu tiên
 
