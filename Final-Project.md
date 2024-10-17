@@ -46,11 +46,16 @@ hiểu về bài toán quản lý khách sạn (tùy chọn).
 ```
 
 # 1. Sơ đồ khối yêu cầu
+
 ## 1.1 DataBase Diagram
 ![](https://github.com/nguyenLong12345/oop_group10_1_1_24_n02/blob/finalProject/img/%E1%BA%A2nh%20ch%E1%BB%A5p%20m%C3%A0n%20h%C3%ACnh%202024-10-17%20130047.png)
 ![](https://github.com/nguyenLong12345/oop_group10_1_1_24_n02/blob/finalProject/img/%E1%BA%A2nh%20ch%E1%BB%A5p%20m%C3%A0n%20h%C3%ACnh%202024-10-16%20230905.png)
+
 ## 1.2 UML Class Diagram
 ![](https://github.com/nguyenLong12345/oop_group10_1_1_24_n02/blob/finalProject/img/%E1%BA%A2nh%20ch%E1%BB%A5p%20m%C3%A0n%20h%C3%ACnh%202024-10-17%20111433.png)
+
+## 1.3 UML Sequence Diagram
+
 #Chức Năng Login:
 ![](https://github.com/nguyenLong12345/oop_group10_1_1_24_n02/blob/finalProject/img/%E1%BA%A2nh%20ch%E1%BB%A5p%20m%C3%A0n%20h%C3%ACnh%202024-10-17%20095700.png)
 
@@ -69,7 +74,7 @@ hiểu về bài toán quản lý khách sạn (tùy chọn).
 #Thêm Phòng:
 ![](https://github.com/nguyenLong12345/oop_group10_1_1_24_n02/blob/finalProject/img/%E1%BA%A2nh%20ch%E1%BB%A5p%20m%C3%A0n%20h%C3%ACnh%202024-10-17%20101042.png)
 
-#Đặt Phòng:
+#Cancel Booking:
 ![](https://github.com/nguyenLong12345/oop_group10_1_1_24_n02/blob/finalProject/img/%E1%BA%A2nh%20ch%E1%BB%A5p%20m%C3%A0n%20h%C3%ACnh%202024-10-17%20103826.png)
 
 #Sửa thông tin khách hàng:
@@ -78,13 +83,15 @@ hiểu về bài toán quản lý khách sạn (tùy chọn).
 #Confirm Booking:
 ![](https://github.com/nguyenLong12345/oop_group10_1_1_24_n02/blob/finalProject/img/%E1%BA%A2nh%20ch%E1%BB%A5p%20m%C3%A0n%20h%C3%ACnh%202024-10-17%20104056.png)
 
-#
-![](
-![](
-## 1.2 UML Sequence Diagram
+#Make Payment:
+![](https://github.com/nguyenLong12345/oop_group10_1_1_24_n02/blob/finalProject/img/%E1%BA%A2nh%20ch%E1%BB%A5p%20m%C3%A0n%20h%C3%ACnh%202024-10-17%20111717.png)
 
+#Booking
+![](https://github.com/nguyenLong12345/oop_group10_1_1_24_n02/blob/finalProject/img/%E1%BA%A2nh%20ch%E1%BB%A5p%20m%C3%A0n%20h%C3%ACnh%202024-10-17%20102544.png)
 
 
 # Giao diện đầu tiên
 
-![](https://github.com/nguyenLong12345/oop_group10_1_1_24_n02/blob/finalProject/img/first.png)
+![](
+![](
+![](
