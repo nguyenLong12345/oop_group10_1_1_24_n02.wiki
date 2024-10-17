@@ -51,7 +51,9 @@ hiểu về bài toán quản lý khách sạn (tùy chọn).
 ## 1.2 UML Class Diagram
 
 ![](https://github.com/nguyenLong12345/oop_group10_1_1_24_n02/blob/finalProject/img/class-diagram.png)
-
+![](
+![](
+![](
 ## 1.2 UML Sequence Diagram
 
 
