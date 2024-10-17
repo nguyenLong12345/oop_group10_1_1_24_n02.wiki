@@ -50,6 +50,7 @@ hiểu về bài toán quản lý khách sạn (tùy chọn).
 ## 1.1 DataBase Diagram
 ![](https://github.com/nguyenLong12345/oop_group10_1_1_24_n02/blob/finalProject/img/%E1%BA%A2nh%20ch%E1%BB%A5p%20m%C3%A0n%20h%C3%ACnh%202024-10-17%20130047.png)
 ![](https://github.com/nguyenLong12345/oop_group10_1_1_24_n02/blob/finalProject/img/%E1%BA%A2nh%20ch%E1%BB%A5p%20m%C3%A0n%20h%C3%ACnh%202024-10-16%20230905.png)
+![](https://github.com/nguyenLong12345/oop_group10_1_1_24_n02/blob/finalProject/img/%E1%BA%A2nh%20ch%E1%BB%A5p%20m%C3%A0n%20h%C3%ACnh%202024-10-16%20223406.png)
 
 ## 1.2 UML Class Diagram
 ![](https://github.com/nguyenLong12345/oop_group10_1_1_24_n02/blob/finalProject/img/%E1%BA%A2nh%20ch%E1%BB%A5p%20m%C3%A0n%20h%C3%ACnh%202024-10-17%20111433.png)
