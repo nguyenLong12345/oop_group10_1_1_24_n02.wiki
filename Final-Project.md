@@ -40,7 +40,7 @@ hiểu về bài toán quản lý khách sạn (tùy chọn).
 + Liệt kê danh sách phòng trống, khách hàng, hóa đơn, đặt phòng.
 + Sửa khách hàng.
 -Bên cạnh đó cũng có thêm phần đăng nhập vào hệ thống để đảm bảo sự bảo mật.
-Ứng dụng sẽ được lưu trữ dữ liệu trên DataBase
+-Ứng dụng sẽ được lưu trữ dữ liệu trên DataBase
 
 
 ```
@@ -57,58 +57,58 @@ hiểu về bài toán quản lý khách sạn (tùy chọn).
 
 ## 1.3 UML Sequence Diagram
 
-#Chức Năng Login:
+# a)Chức Năng Login:
 ![](https://github.com/nguyenLong12345/oop_group10_1_1_24_n02/blob/finalProject/img/%E1%BA%A2nh%20ch%E1%BB%A5p%20m%C3%A0n%20h%C3%ACnh%202024-10-17%20095700.png)
 
-#Chức Năng Load Data:
+# b)Chức Năng Load Data:
 ![](https://github.com/nguyenLong12345/oop_group10_1_1_24_n02/blob/finalProject/img/%E1%BA%A2nh%20ch%E1%BB%A5p%20m%C3%A0n%20h%C3%ACnh%202024-10-17%20110129.png)
 
-#Tìm Phòng:
+# c)Tìm Phòng:
 ![](https://github.com/nguyenLong12345/oop_group10_1_1_24_n02/blob/finalProject/img/%E1%BA%A2nh%20ch%E1%BB%A5p%20m%C3%A0n%20h%C3%ACnh%202024-10-17%20113934.png)
 
-#Sửa Phòng:
+# d)Sửa Phòng:
 ![](https://github.com/nguyenLong12345/oop_group10_1_1_24_n02/blob/finalProject/img/%E1%BA%A2nh%20ch%E1%BB%A5p%20m%C3%A0n%20h%C3%ACnh%202024-10-17%20113224.png)
 
-#Xóa Phòng:
+# e)Xóa Phòng:
 ![](https://github.com/nguyenLong12345/oop_group10_1_1_24_n02/blob/finalProject/img/%E1%BA%A2nh%20ch%E1%BB%A5p%20m%C3%A0n%20h%C3%ACnh%202024-10-17%20104600.png)
 
-#Thêm Phòng:
+# f)Thêm Phòng:
 ![](https://github.com/nguyenLong12345/oop_group10_1_1_24_n02/blob/finalProject/img/%E1%BA%A2nh%20ch%E1%BB%A5p%20m%C3%A0n%20h%C3%ACnh%202024-10-17%20101042.png)
 
-#Cancel Booking:
+# g)Cancel Booking:
 ![](https://github.com/nguyenLong12345/oop_group10_1_1_24_n02/blob/finalProject/img/%E1%BA%A2nh%20ch%E1%BB%A5p%20m%C3%A0n%20h%C3%ACnh%202024-10-17%20103826.png)
 
-#Sửa thông tin khách hàng:
+# h)Sửa thông tin khách hàng:
 ![](https://github.com/nguyenLong12345/oop_group10_1_1_24_n02/blob/finalProject/img/%E1%BA%A2nh%20ch%E1%BB%A5p%20m%C3%A0n%20h%C3%ACnh%202024-10-17%20113102.png)
 
-#Confirm Booking:
+# j)Confirm Booking:
 ![](https://github.com/nguyenLong12345/oop_group10_1_1_24_n02/blob/finalProject/img/%E1%BA%A2nh%20ch%E1%BB%A5p%20m%C3%A0n%20h%C3%ACnh%202024-10-17%20104056.png)
 
-#Make Payment:
+# k)Make Payment:
 ![](https://github.com/nguyenLong12345/oop_group10_1_1_24_n02/blob/finalProject/img/%E1%BA%A2nh%20ch%E1%BB%A5p%20m%C3%A0n%20h%C3%ACnh%202024-10-17%20111717.png)
 
-#Booking
+# l)Booking
 ![](https://github.com/nguyenLong12345/oop_group10_1_1_24_n02/blob/finalProject/img/%E1%BA%A2nh%20ch%E1%BB%A5p%20m%C3%A0n%20h%C3%ACnh%202024-10-17%20102544.png)
 
 
-# Giao diện đầu tiên
+#2. Giao diện đầu tiên
 
-# Cửa sổ đăng nhập:
+# a)Cửa sổ đăng nhập:
 
 ![](https://github.com/nguyenLong12345/oop_group10_1_1_24_n02/blob/finalProject/img/%E1%BA%A2nh%20ch%E1%BB%A5p%20m%C3%A0n%20h%C3%ACnh%202024-10-16%20220508.png)
 
-#Cửa sổ chính:
+# b)Cửa sổ chính:
 
 ![](https://github.com/nguyenLong12345/oop_group10_1_1_24_n02/blob/finalProject/img/%E1%BA%A2nh%20ch%E1%BB%A5p%20m%C3%A0n%20h%C3%ACnh%202024-10-16%20220709.png)
 
-#Cửa sổ liệt kê hóa đơn:
+# c)Cửa sổ liệt kê hóa đơn:
 
 ![](https://github.com/nguyenLong12345/oop_group10_1_1_24_n02/blob/finalProject/img/%E1%BA%A2nh%20ch%E1%BB%A5p%20m%C3%A0n%20h%C3%ACnh%202024-10-16%20220833.png)
 
-#Cửa sổ liệt kê danh sách khách hàng:
+# d)Cửa sổ liệt kê danh sách khách hàng:
 
 ![](https://github.com/nguyenLong12345/oop_group10_1_1_24_n02/blob/finalProject/img/%E1%BA%A2nh%20ch%E1%BB%A5p%20m%C3%A0n%20h%C3%ACnh%202024-10-16%20220738.png)
 
-#Cửa sổ liệt kê danh sách đặt phòng:
+# c)Cửa sổ liệt kê danh sách đặt phòng:
 
 ![](https://github.com/nguyenLong12345/oop_group10_1_1_24_n02/blob/finalProject/img/%E1%BA%A2nh%20ch%E1%BB%A5p%20m%C3%A0n%20h%C3%ACnh%202024-10-16%20220805.png)
