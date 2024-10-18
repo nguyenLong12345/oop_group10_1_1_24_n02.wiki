@@ -130,6 +130,6 @@ Link Youtube: https://www.youtube.com/watch?v=AIDsb8iISz8
 	Những khó khăn:
 -	Về mặt thời gian cần thêm để phát triển đầy đủ
 -	Code chưa được gọn gàn
--	Vẫn còn vướn vài kiến của thức môn học
+-	Vẫn còn vướng mắc vài kiến của thức môn học
 
 '''
