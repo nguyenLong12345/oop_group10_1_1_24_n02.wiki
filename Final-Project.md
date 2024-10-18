@@ -117,7 +117,7 @@ hiểu về bài toán quản lý khách sạn (tùy chọn).
 
 Link Youtube: https://www.youtube.com/watch?v=AIDsb8iISz8
 
-# 4. Phân công công việc
+# 4. Tổng kết phầm mềm
 
 '''
 	Đạt được:
@@ -131,5 +131,12 @@ Link Youtube: https://www.youtube.com/watch?v=AIDsb8iISz8
 -	Về mặt thời gian cần thêm để phát triển đầy đủ
 -	Code chưa được gọn gàn
 -	Vẫn còn vướng mắc vài kiến của thức môn học
+
+'''
+# 5.Phân công và chức vụ
+'''
++ Nguyễn Công Long(mentor): Code chính, Hướng dẫn  và giám sát.(60% công việc tổng).
+
++ Nguyễn Chí Tài: Báo cáo, Video, Vẽ đồ thị, code phụ (40%  công việc tổng).
 
 '''
