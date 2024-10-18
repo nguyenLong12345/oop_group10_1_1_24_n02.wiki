@@ -112,3 +112,24 @@ hiểu về bài toán quản lý khách sạn (tùy chọn).
 # c)Cửa sổ liệt kê danh sách đặt phòng:
 
 ![](https://github.com/nguyenLong12345/oop_group10_1_1_24_n02/blob/finalProject/img/%E1%BA%A2nh%20ch%E1%BB%A5p%20m%C3%A0n%20h%C3%ACnh%202024-10-16%20220805.png)
+
+# 3.Liên kết bài trình bày và demo
+
+Link Youtube: https://www.youtube.com/watch?v=AIDsb8iISz8
+
+# 4. Phân công công việc
+
+'''
+	Đạt được:
+-	Thực hiện thành công phần mềm quản lý
+-	Đạt đủ theo yêu cầu ban đầu 
+-	Thực hiện theo đúng ý tưởng đề ra
+-	Ứng dụng có tiềm năng phát triển thêm
+-	Hiểu và vận dụng được môn học 
+
+	Những khó khăn:
+-	Về mặt thời gian cần thêm để phát triển đầy đủ
+-	Code chưa được gọn gàn
+-	Vẫn còn vướn vài kiến của thức môn học
+
+'''
